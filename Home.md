@@ -104,8 +104,9 @@ xx = MetabolicFluxAnalysis.sample_unif_hr( rfd_parametrization.p_opt , rfd_param
 xx_flux = MetabolicFluxAnalysis.eval_opt2raw(rfd_parametrization,xx)
 ```
 
-[[https://github.com/lithom/MetabolicFluxAnalysis/blob/master/datasets/antoniewicz_toy_network/example_2d_r02_r05.png|alt=2d analysis]]
+[[https://github.com/lithom/MetabolicFluxAnalysis.jl/blob/master/datasets/antoniewicz_toy_network/example_2d_r02_r05.png|alt=2d analysis]]
 
+This kind of analysis (just plotting projected samples in 2d) is only possible in this low-dimensional toy example. For real world problems, other methods have to be used.
 
 
 
