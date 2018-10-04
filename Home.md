@@ -1,7 +1,9 @@
 Welcome to the MetabolicFluxAnalysis.jl wiki!
 
-Introductory example (can be found in /datasets/antoniewicz_toy_network/run_toy_network.jl):
+# Introductory example
+(can be found in /datasets/antoniewicz_toy_network/run_toy_network.jl):
 
+## Input File
 We consider the following toy experiment, specified in .fluxi format (see here for a specification)
 
 ```
@@ -49,6 +51,8 @@ R_Fout > 0
 LinearConstraintsSetEnd:{ConstraintsExchange}
 ```
 
+## General workflow for setting up for the analysis
+
 Analyzing stationary labeling experiments (given experimental data and given a network) usually involves the following steps:
 
 0. Load all data, i.e.:
@@ -87,8 +91,11 @@ fp1 = MetabolicFluxAnalysis.get_flux_polyhedron( fluxi1.net , fluxi1.linear_cons
 # parametrize the flux polytope
 rfd_parametrization = MetabolicFluxAnalysis.get_rounded_fulldimensional_parametrization( fp1 ; remove_red_constr=1)
 ```
-
 The parametrization and the ilee contain all information necessary to analyze the labeling experiment.
+
+
+## Start analyzing the experiment
+
 For this toy network we can analyze by generating and evaluating uniform samples over the flux polytope:
 ```
 # generate some uniform samples over polytope (over the parametrized flux space):
