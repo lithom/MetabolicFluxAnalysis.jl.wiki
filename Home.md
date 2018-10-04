@@ -51,7 +51,7 @@ R_Fout > 0
 LinearConstraintsSetEnd:{ConstraintsExchange}
 ```
 
-## General workflow for setting up for the analysis
+## General workflow for setting up the analysis
 
 Analyzing stationary labeling experiments (given experimental data and given a network) usually involves the following steps:
 
