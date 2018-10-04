@@ -104,6 +104,8 @@ xx = MetabolicFluxAnalysis.sample_unif_hr( rfd_parametrization.p_opt , rfd_param
 xx_flux = MetabolicFluxAnalysis.eval_opt2raw(rfd_parametrization,xx)
 ```
 
+[[https://github.com/lithom/MetabolicFluxAnalysis/blob/master/datasets/antoniewicz_toy_network/example_2d_r02_r05.png|alt=2d analysis]]
+
 
 
 
