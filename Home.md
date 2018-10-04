@@ -96,7 +96,7 @@ The parametrization and the ilee contain all information necessary to analyze th
 
 ## Start analyzing the experiment
 
-We can analyze this toy network e.g. by generating uniform samples over the flux polytope and evaluate them:
+We can analyze this toy network e.g. by generating uniform samples over the flux polytope and evaluating them:
 ```
 # generate some uniform samples over polytope (over the parametrized flux space):
 xx = MetabolicFluxAnalysis.sample_unif_hr( rfd_parametrization.p_opt , rfd_parametrization.cheby_p_opt , 5000 , 1000 );
