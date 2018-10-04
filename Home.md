@@ -88,7 +88,17 @@ fp1 = MetabolicFluxAnalysis.get_flux_polyhedron( fluxi1.net , fluxi1.linear_cons
 rfd_parametrization = MetabolicFluxAnalysis.get_rounded_fulldimensional_parametrization( fp1 ; remove_red_constr=1)
 ```
 
-This 
+The parametrization and the ilee contain all information necessary to analyze the labeling experiment.
+For this toy network we can analyze by generating and evaluating uniform samples over the flux polytope:
+```
+# generate some uniform samples over polytope (over the parametrized flux space):
+xx = MetabolicFluxAnalysis.sample_unif_hr( rfd_parametrization.p_opt , rfd_parametrization.cheby_p_opt , 5000 , 1000 );
+# transform samples from the domain space of the parametrization to flux maps:
+xx_flux = MetabolicFluxAnalysis.eval_opt2raw(rfd_parametrization,xx)
+```
+
+
+
 
 
 
